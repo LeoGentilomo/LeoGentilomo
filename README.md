@@ -3,6 +3,8 @@
 
 <h2><a href="https://github.com/LeoGentilomo/CV-Leo" target="_blank">My CV</a></h2>
 
+<h2><a href="https://scholar.google.com/citations?user=YvtTbjUAAAAJ&hl=it&oi=ao" target="_blank">Scholar</a></h2>
+
 <h2>📚 Education:</h2>
 
 - <b>Phd on Quantum Technologies at [University of Trieste](https://df.units.it)/[ICTP](https://www.ictp.it) (ongoing)</b>
